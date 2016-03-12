@@ -1,0 +1,1 @@
+Planowany podział na wersje i iteracje
