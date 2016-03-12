@@ -20,3 +20,8 @@
     * jeżeli jest to zadanie dla innej grupy, proszę nie podpinać go pod żadną iterację / osobę
     * jeżeli jest to jakaś zupełnie nowa funkcjonalność dotycząca własnej części projektu, proszę nie podpinać go pod żadną iterację
     * jeżeli nowo utworzone zadanie można potraktować jako podzadanie (subtask) już istniejącego, dużego zadania, proszę umieścić odnośnik do zadania głównego w nowym zadaniu. Taka sytuacja może się zdarzyć, np. jeżeli osoby wewnątrz grupy uznają, że jakieś zadanie można podzielić na mniejsze i przypisane różnym osobom.
+4. Wymagania
+  * wymagania będą umiejscowione na tej wiki, na osobnych stronach powiązanych z poszczególnymi częściami projektu
+  * każda osoba powinna zapoznać się z wymaganiami związanymi z jej częścią projektu (niektóre grupy będą mieć więcej niż jedną stronę na wiki)
+  * proszę nie modyfikować na własną rękę wymagań. Uwagi i propozycje proszę pisać w sekcji *"Uwagi, dyskusje"*, która znajduje się na dole każdej strony z wymaganiami
+  * wymagania mogą ulec modyfikacji w trakcie trwania projektu, jednak poważne zmiany będą uzgadniane z konkretną grupą bądź całym zespołem (dla przykładu, poważną zmianą jest zmiana funkcjonalności, niepoważną - poprawa literówki lub dodanie nowych informacji mających na celu dospecyfikowanie wymagania)
