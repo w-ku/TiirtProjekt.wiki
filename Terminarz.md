@@ -2,7 +2,6 @@ Poniżej znajduje się planowany podział na wersje i iteracje.
 
 # Uwaga: wersja wstępna
 
-
 ## Wersja 1. (06.04.2016)
 
 #### Iteracja 0. (do 16.03.2016)
@@ -46,3 +45,8 @@ Iteracja "zapasowa", w razie konieczności dopracowania jakichś elementów proj
 
 
 ## Wersja 3. (?)
+
+
+# Uwaga
+
+W wypadku dużych spóźnień, może się okazać, że trzeba będzie dodać dodatkową iterację do pierwszej wersji. Wtedy rzeczy przypisane do iteracji 3. przejdą na 4., a z 4. na 5.
