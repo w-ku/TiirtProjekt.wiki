@@ -1,6 +1,8 @@
 # Teoria i inżynieria ruchu teleinformatycznego - projekt
 
 * [[Cele i ogólne założenia projektu]]
+* [[Zasady pracy nad projektem (workflow)]]
+* [[Terminarz]]
 * [[Model symulacji dla algorytmu wiadrowego]]
 * [[Model symulacji dla alternatywnego algorytmu]]
 * Wymagania
@@ -13,5 +15,4 @@
   * [[Porównanie algorytmów|Wymagania: Porównanie algorytmów]]
   * [[Wizualizacja porównania algorytmów|Wymagania: Wizualizacja porównania algorytmów]]
   * [[Raport|Wymagania: Raport]]
-* [[Terminarz]]
 * [[Wybrane narzędzia]]
