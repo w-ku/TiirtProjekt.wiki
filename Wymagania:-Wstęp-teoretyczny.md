@@ -1,6 +1,3 @@
-# Wymagania docelowe
-
-
 ### 01: Znalezienie i zapoznanie się ze źródłami potrzebnymi do wykonania wstępu teoretycznego
 
 Należy zapoznać się z obecnym stanem wiedzy na temat analizy i kształtowania ruchu sieciowego (z wyszczególnieniem problemu kontroli dostępu), tzn. znalezienie i zapoznanie się ze źródłami (książki, publikacje naukowe).
