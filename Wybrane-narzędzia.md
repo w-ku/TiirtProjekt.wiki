@@ -1,25 +1,25 @@
 Tu znajdują się wybrane narzędzia, technologie, frameworki itp. wykorzystywane w konkretnych elementach projektu.
 
-### Zarządanie projektem
+#### Zarządanie projektem
 
 Issue tracker: [GitHub Issues](https://github.com/w-ku/TiirtProjekt/issues)
 
 Zarządzanie wymaganiami: [GitHub Wiki](https://github.com/w-ku/TiirtProjekt/wiki)
 
 
-### Teoria
+#### Teoria
 
 
-### Implementacja symulacji algorytmu cieknącego wiadra
+#### Implementacja symulacji algorytmu cieknącego wiadra
 
 
-### Wizualizacja wyników działania algorytmu
+#### Wizualizacja wyników działania algorytmu
 
 
-### Przeprowadzenie pomiarów
+#### Przeprowadzenie pomiarów
 
 
-### Implementacja symulacji algorytmu alternatywnego
+#### Implementacja symulacji algorytmu alternatywnego
 
 
-### Raport
+#### Raport
