@@ -1,6 +1,8 @@
 # Teoria i inżynieria ruchu teleinformatycznego - projekt
 
 * [[Cele i ogólne założenia projektu]]
+* [[Model symulacji dla algorytmu wiadrowego]]
+* [[Model symulacji dla alternatywnego algorytmu]]
 * Wymagania
   * [[Wstęp teoretyczny|Wymagania: Wstęp teoretyczny]]
   * [[Implementacja algorytmu wiadrowego|Wymagania: Implementacja algorytmu wiadrowego]]
