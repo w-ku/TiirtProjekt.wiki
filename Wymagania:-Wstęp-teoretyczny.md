@@ -65,3 +65,7 @@ Należy ustalić format, w jakim dane wstępu teoretycznego zostaną przekazane 
 Jest to uzależnione od wybranych narzędzi w tej grupie jak i grupie redagujacej raport.
 
 **Zakres iteracji:** 0 - 1
+
+
+# Uwagi, dyskusje
+
