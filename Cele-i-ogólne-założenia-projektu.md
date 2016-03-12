@@ -4,7 +4,7 @@ Głównym celem projektu jest zapoznanie się z problemami analizy i kształtowa
 * porównujących skuteczność konkretnej wersji algorytmu wiadra z żetonami ze względu na parametry (pojemność wiadra, szybkosć napływania żetonów, rozkład strumienia zgłoszeń),
 * porównujących skuteczność konkretnej wersji algorytmu wiadra z żetonami ze skutecznością alternatywnego algorytmu.
 
-Aby uniknąć nieporozumień: "konkretna wersja algorytmu wiadra z żetonami" odnosi się do wersji algorytmu rozważanej w ramach projektu (tu będzie link do strony z modelem). Na roboczo można przyjąć nazwę "algorytm wiadrowy".
+Aby uniknąć nieporozumień: "konkretna wersja algorytmu wiadra z żetonami" odnosi się do [[wersji algorytmu rozważanej w ramach projektu|Model symulacji dla algorytmu wiadrowego]]. Na roboczo można przyjąć nazwę "algorytm wiadrowy".
 
 
 ## Założenia projektu
