@@ -18,7 +18,7 @@ Kolejka zgłoszeń wygenerowanych przez G. Ostatnio nadeszłe zgłoszenia ląduj
 
 ### Wiadro
 
-Obiekt charakteryzujący się parametrem L (maksymalna liczba żetonów) oraz V<sub>Z</sub> (prędkość napływania żetonów).
+Obiekt charakteryzujący się parametrem L (maksymalna liczba żetonów) oraz V<sub>Z</sub> (prędkość napływania żetonów). Oprócz tego wiadro pamięta aktualną liczbę żetonów.
 
 
 ### D - obiekt decyzyjny
