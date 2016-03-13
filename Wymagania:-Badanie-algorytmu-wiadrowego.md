@@ -76,8 +76,8 @@ Grupie od raportu należy dostarczyć obrazki z wykresami.
 Grupie od algorytmu alternatywnego należy dostarczyć wyniki pomiarów w takiej formie, by mogły być one wykorzystane do porównania obu algorytmów.
 
 W skrócie:
-* dla pomiarów z wykorzystaniem rozkładu Poissona: prawdopodobieństwo odrzucenia zgłoszenia wyliczone dla każdej krotki (L, V<sub>Z</sub>, &lambda;),
-* dla pomiarów z wykorzystaniem rozkładu On-Off: prawdopodobieństwo odrzucenia zgłoszenia wyliczone dla każdej krotki (L, V<sub>Z</sub>, &lambda;, R<sub>ON</sub>).
+* dla pomiarów z wykorzystaniem rozkładu Poissona: prawdopodobieństwo odrzucenia zgłoszenia wyliczone dla każdej rozważanej krotki (L, V<sub>Z</sub>, &lambda;),
+* dla pomiarów z wykorzystaniem rozkładu On-Off: prawdopodobieństwo odrzucenia zgłoszenia wyliczone dla każdej rozważanej krotki (L, V<sub>Z</sub>, &lambda;, R<sub>ON</sub>).
 
 Proszę ustalić szczegóły z grupą od alg. alternatywnego (może jakiś inny format będzie wygodniejszy).
 
