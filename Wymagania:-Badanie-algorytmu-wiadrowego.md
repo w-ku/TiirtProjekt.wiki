@@ -71,7 +71,7 @@ Grupie od raportu należy dostarczyć obrazki z wykresami.
 
 ---
 
-#### 07: Ustalenie formatu danych przekazanych grupie od algorytmu alternatywnego
+#### 08: Ustalenie formatu danych przekazanych grupie od algorytmu alternatywnego
 
 Grupie od algorytmu alternatywnego należy dostarczyć wyniki pomiarów w takiej formie, by mogły być one wykorzystane do porównania obu algorytmów.
 
