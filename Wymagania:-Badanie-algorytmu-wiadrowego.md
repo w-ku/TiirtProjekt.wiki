@@ -65,7 +65,7 @@ Wyniki pomiarów powinny mieć postać wykresów funkcji przyporządkowującej p
 
 #### 07: Ustalenie formatu danych przekazanych grupie od raportu
 
-Grupie od raportu należy dostarczyć obrazki z wykresami.
+Grupie od raportu należy dostarczyć obrazki z wykresami, opis przeprowadzonego badania (wybrane kombinacje parametrów itp.) i wnioski.
 
 **Zakres iteracji:** 2 - 4
 
