@@ -1,22 +1,35 @@
-## Cele projektu
+Głównymi celami projektu są:
 
-Głównym celem projektu jest zapoznanie się z problemami analizy i kształtowania ruchu sieciowego (z wyszczególnieniem problemu kontroli dostępu), zaimplementowanie symulacji działania konkretnej wersji algorytmu wiadra z żetonami oraz jakiegoś alternatywnego algorytmu, a następnie przeprowadzenie eksperymentów:
-* porównujących skuteczność konkretnej wersji algorytmu wiadra z żetonami ze względu na parametry (pojemność wiadra, szybkosć napływania żetonów, rozkład strumienia zgłoszeń),
-* porównujących skuteczność konkretnej wersji algorytmu wiadra z żetonami ze skutecznością alternatywnego algorytmu.
+1. Studia literaturowe polegające na zapoznaniu się z problemami analizy i kształtowania ruchu sieciowego (z wyszczególnieniem problemu kontroli dostępu) oraz obecnym stanem wiedzy na ten temat.
 
-Aby uniknąć nieporozumień: "konkretna wersja algorytmu wiadra z żetonami" odnosi się do [[wersji algorytmu rozważanej w ramach projektu|Model symulacji dla algorytmu wiadrowego]]. Na roboczo można przyjąć nazwę "algorytm wiadrowy".
+2. Zaimplementowanie konkretnej wersji algorytmu wiadra z żetonami.
 
+3. Zaimplementowanie symulacji mającej na celu umożliwienie przetestowania tejże wersji algorytmu wiadra z żetonami dla następujących problemów kontroli dostępu:
+  * bez kolejki zgłoszeń oczekujących (L<sub>Q</sub> = 0),
+  * z nieskończoną kolejką zgłoszeń oczekujących (L<sub>Q</sub> = &#x221e;),
+  * ze skończoną kolejką zgłoszeń oczekujących (L<sub>Q</sub> = K).
 
-## Założenia projektu
+  Dla każdego problemu należy rozważyć dwa przypadki (podproblemy):
+  * równomierne przybywanie zgłoszeń: strumień zgłoszeń o rozkładzie Poissona z ustalonym parametrem &lambda;,
+  * "wybuchy" zgłoszeń: strumień zgłoszeń o rozkładzie On-Off z ustalonymi parametrami R<sub>ON</sub> (stosunek czasu w stanie ON do sumarycznego czasu działania symulacji) i &lambda; (intensywność przybywania zgłoszeń w stanie ON).
 
-Projekt można podzielić na następujące części:
-* przygotowanie wstępu teoretycznego
-* implementacja symulacji działania algorytmu wiadrowego
-* przeprowadzenie badań ilościowych porównujących skuteczność algorytmu wiadrowego ze względu na parametry (pojemność wiadra, szybkosć napływania żetonów, rozkład strumienia zgłoszeń)
-* wizualizacja wyników (w postaci wykresów)
-* implementacja symulacji działania alternatywnego algorytmu
-* przeprowadzenie badań ilościowych porównujących skuteczność algorytmu wiadrowego ze skutecznością alternatywnego algorytmu
-* wizualizacja wyników (w postaci wykresów)
-* sformułowanie wniosków
+  Zakładamy, że:
+  - wszystkie zgłoszenia należą do tej samej klasy i "kosztują" jeden żeton,
+  - kolejka zgłoszeń oczekujących jest kolejką typu FCFS (first-come, first-served).
+
+4. Przeprowadzenie eksperymentów badających skuteczność algorytmu wiadra z żetonami ze względu na parametry algorytmu:
+  * maksymalna liczba żetonów w wiadrze L<sub>Z</sub>,
+  * szybkosć napływania żetonów V<sub>Z</sub>,
+
+  dla podanych w poprzednim punkcie problemów (z uwzględnieniem obu przypadków strumienia zgłoszeń), przy czym:
+  * dla problemu L<sub>Q</sub> = 0 należy zbadać prawdopodobieństwo odrzucenia zgłoszenia
+  * dla problemu L<sub>Q</sub> = &#x221e; należy zbadać średnie opóźnienie dostępu zgłoszenia (średni czas oczekiwania w kolejce)
+  * dla problemu L<sub>Q</sub> = K należy zbadać zarówno średnie opóźnienie dostępu zgłoszenia (średni czas oczekiwania w kolejce), jak i prawdopodobieństwo odrzucenia zgłoszenia. Należy rozważyć kilka wartości K (trzy lub cztery).
+
+5. Zwizualizowanie wyników eksperymentów w postaci wykresów.
+
+6. Sformułowanie wniosków na podstawie wyników eksperymentów i - jeżeli to możliwe - skonfrontowanie ich z obecnym stanem wiedzy poznanym w ramach studiów literaturowych.
+
+7. Przygotowanie raportu zawierającego wyniki prac.
 
 Szczegółowe wymagania znajdą się na stronach poświęconych konkretnym częściom projektu.
