@@ -1,89 +1,116 @@
-#### 01: Ustalenie sposobu przeprowadzenia pomiarów dla symulacji algorytmu wiadrowego
+# Ogólne wymagania
 
-Należy zdecydować się na sposób, w jaki zostaną przeprowadzone pomiary.
+Ogólnie nt. tego, co trzeba zrobić: [[Cele i ogólne założenia projektu]] (punkty 4, 5, 6).
 
-Należy ten sposób uzgodnić z grupą od implementacji algorytmu wiadrowego. Jednocześnie należy uzgodnić z grupą od implementacji algorytmu alternatywnego, czy nie dałoby się tego sposobu wykorzystać w jej przypadku.
+Punkt 6. (*"skonfrontowanie wyników z obecnym stanem wiedzy poznanym w ramach studiów literaturowych"*) należy skonsultować z grupą od teorii.
 
-**Zakres iteracji:** 0 - 1
+## Badania
 
----
+Należy przyjąć ten sam czas trwania symulacji dla wszystkich przypadków testowych (czas trwania symulacji będzie podawany programowi jako argument).
 
-#### 02: Ustalenie sposobu wizualizacji wyników pomiarów dla symulacji algorytmu wiadrowego
 
-Wyniki pomiarów powinny mieć postać wykresów funkcji. Najlepiej, aby na jednym układzie współrzędnych można było przedstawić kilka wykresów.
+### Badania dla strumienia o rozkładzie Poissona
 
-Należy zdecydować się na sposób, jakim ten efekt może być osiągnięty.
+Parametry:
 
-Należy ten sposób uzgodnić z grupą od implementacji algorytmu wiadrowego. Jednocześnie należy uzgodnić z grupą od implementacji algorytmu alternatywnego, czy nie dałoby się tego sposobu wykorzystać w jej przypadku.
+1. Rozmiar kolejki zgłoszeń oczekujących: L<sub>Q</sub> &isin; { 0, &#x221e;, L<sub>Q<sub>1</sub></sub>, L<sub>Q<sub>2</sub></sub>, L<sub>Q<sub>3</sub></sub>, ... }
+2. Maksymalna liczba żetonów w wiadrze: L<sub>Z</sub> &isin; { L<sub>Z<sub>1</sub></sub>, L<sub>Z<sub>2</sub></sub>, L<sub>Z<sub>3</sub></sub>, ... }
+3. Prędkość napływania żetonów: V<sub>Z</sub> &isin; { V<sub>Z<sub>1</sub></sub>, V<sub>Z<sub>2</sub></sub>, V<sub>Z<sub>3</sub></sub>, ... }
+4. Intensywność zgłoszeń: &lambda; &isin; { &lambda;<sub>1</sub>, &lambda;<sub>2</sub>, ..., &lambda;<sub>max</sub> }
 
-Należy uwzględnić:
-* możliwość zrobienia wizualizacji bezpośrednio w aplikacji (w tym wypadku osoba przydzielona będzie pracować nad tym samym kodem, co osoby od implementacji),
-* łatwość eksportu do pliku graficznego,
-* sparametryzowanie osi - w późniejszym etapie będzie konieczne przetestowanie strumienia zgłoszeń o rozkładzie on-off, co oznacza, że lambda będzie ustalonym parametrem, a nie zmienną. Oprócz tego być może dałoby się wykorzystać tę wizualizację do zaprezentowania wyników porównania z algorytmem alternatywnym.
+Ustalone wartości:
 
-**Zakres iteracji:** 0 - 1
+| L<sub>Q</sub>             | Wartość |
+|---------------------------|---------|
+| L<sub>Q<sub>1</sub></sub> |         |
+| L<sub>Q<sub>2</sub></sub> |         |
+| L<sub>Q<sub>3</sub></sub> |         |
+| ...                       |         |
 
----
+| L<sub>Z</sub>             | Wartość |
+|---------------------------|---------|
+| L<sub>Z<sub>1</sub></sub> |         |
+| L<sub>Z<sub>2</sub></sub> |         |
+| L<sub>Z<sub>3</sub></sub> |         |
+| ...                       |         |
 
-#### 03: Przeprowadzenie pomiarów dla symulacji algorytmu wiadrowego dla strumienia zgłoszeń o rozkładzie Poissona
+| V<sub>Z</sub>             | Wartość |
+|---------------------------|---------|
+| V<sub>Z<sub>1</sub></sub> |         |
+| V<sub>Z<sub>2</sub></sub> |         |
+| V<sub>Z<sub>3</sub></sub> |         |
+| ...                       |         |
 
-Dla ustalonych L oraz V<sub>Z</sub> zmierzyć prawdopodobieństwo odrzucenia zgłoszenia dla powiększającej się wartości &lambda;.
+| &lambda;                         | Wartość |
+|----------------------------------|---------|
+| ile wartości &lambda;            |         |
+| odstęp między kolejnymi &lambda; |         |
 
-Propozycja sposobu: Ustalamy jakieś L oraz V<sub>Z</sub>. Dla zwiększającej się &lambda; uruchamiamy symulację na określony czas. Po jego upływie znamy liczbę zaakceptowanych i odrzuconych zgłoszeń. Próbę wypada powtórzyć kilka razy i wyznaczyć średnią stosunku odrzuconych zgłoszeń do wszystkich zgłoszeń.
 
-Należy opisać sposób przeprowadzenia eksperymentów.
+## Wizualizacja
 
-**Zakres iteracji:** 2
+Wizualizacja wyników polega na przedstawieniu ich w formie obrazków zawierających odpowiednio pogrupowane i opisane wykresy.
 
----
+### Badania dla strumienia o rozkładzie Poissona
 
-#### 04: Wizualizacja wyników pomiarów dla symulacji algorytmu wiadrowego dla strumienia zgłoszeń o rozkładzie Poissona
+Należy wykonać dwa typy wykresów:
+* Prawdopodobieństwo odrzucenia zgłoszenia (przypadki L<sub>Q</sub> = 0 oraz L<sub>Q</sub> = K)
+  * OX - &lambda; rosnąca od 0 do ustalonego &lambda;<sub>max</sub>
+  * OY - prawdopodobieństwo odrzucenia zgłoszenia (wartości z przedziału [0, 1])
+* Średnie opóźnienie złoszenia (przypadki L<sub>Q</sub> = &#x221e; oraz L<sub>Q</sub> = K)
+  * OX - &lambda; rosnąca od 0 do ustalonego &lambda;<sub>max</sub>
+  * OY - średnie opóźnienie złoszenia
 
-Wyniki pomiarów powinny mieć postać wykresów funkcji przyporządkowującej prawdopodobieństwo odrzucenia zgłoszenia wartościom &lambda; (dla ustalonych L oraz V<sub>Z</sub>). Najlepiej, aby na jednym układzie współrzędnych można było przedstawić kilka wykresów (np. trzy wykresy dla ustalonej V<sub>Z</sub> oraz L równych odpowiednio 5, 10, 15).
+Na jednym obrazku powinno znaleźć się kilka wykresów pogrupowanych względem L<sub>Q</sub> oraz jednego z ustalonych parametrów wiadra, tj.:
+* dla ustalonych L<sub>Q</sub> i L<sub>Z</sub> na obrazku powinny się znaleźć wykresy odpowiadające rozważanym wartościom V<sub>Z<sub>1</sub></sub>, V<sub>Z<sub>2</sub></sub>, ... 
+* dla ustalonych L<sub>Q</sub> i V<sub>Z</sub> na obrazku powinny się znaleźć wykresy odpowiadające rozważanym wartościom L<sub>Z<sub>1</sub></sub>, L<sub>Z<sub>2</sub></sub>, ... 
 
-**Zakres iteracji:** 2
+### Badania dla strumienia o rozkładzie On-Off
 
----
+Typy wykresów takie same jak w przypadku strumienia o rozkładzie Poissona.
 
-#### 05: Przeprowadzenie pomiarów dla symulacji algorytmu wiadrowego dla strumienia zgłoszeń o rozkładzie On-Off
+Na jednym obrazku powinno znaleźć się kilka wykresów pogrupowanych względem L<sub>Q</sub> i ustalonego R<sub>ON</sub> oraz jednego z ustalonych parametrów wiadra, tj.:
+* dla ustalonych L<sub>Q</sub>, R<sub>ON</sub> i L<sub>Z</sub> na obrazku powinny się znaleźć wykresy odpowiadające rozważanym wartościom V<sub>Z<sub>1</sub></sub>, V<sub>Z<sub>2</sub></sub>, ... 
+* dla ustalonych L<sub>Q</sub>, R<sub>ON</sub> i V<sub>Z</sub> na obrazku powinny się znaleźć wykresy odpowiadające rozważanym wartościom L<sub>Z<sub>1</sub></sub>, L<sub>Z<sub>2</sub></sub>, ... 
 
-Dla ustalonych L, V<sub>Z</sub> oraz &lambda; zmierzyć prawdopodobieństwo odrzucenia zgłoszenia dla powiększającej się wartości R<sub>ON</sub>.
 
-Należy opisać sposób przeprowadzenia eksperymentów.
+## Wnioski i opis sposobu przeprowadzenia badań
 
-**Zakres iteracji:** 3 - 4
+Należy sformułować wnioski na podstawie przeprowadzonych badań, m.in.:
+* ogólna charakterystyka wykresów (jak wzrost &lambda; wpływa na badane wartości)
+* wartości graniczne &lambda; dla konkretnych zestawów parametrów wiadra (czyli jak bardzo intensywny strumień wiadro o danych parametrach jest w stanie obsłużyć)
+* jak otrzymane wyniki mają się do obecnego stanu wiedzy (uzgodnić z grupą od teorii)
 
----
+Lista zostanie poszerzona/dospecyfikowana później (w czasie prac na 2. wersją projektu).
 
-#### 06: Wizualizacja wyników pomiarów dla symulacji algorytmu wiadrowego dla strumienia zgłoszeń o rozkładzie On-Off
+Oprócz tego należy opisać sposób przeprowadzonych badań, a więc użyte parametry, czas trwania symulacji, ilość powtórzeń dla tych samych parametrów, użycie skryptów, narzędzi do wizualizacji itp.
 
-Wyniki pomiarów powinny mieć postać wykresów funkcji przyporządkowującej prawdopodobieństwo odrzucenia zgłoszenia wartościom R<sub>ON</sub> (dla ustalonych L, V<sub>Z</sub> oraz &lambda;). Najlepiej, aby na jednym układzie współrzędnych można było przedstawić kilka wykresów.
 
-**Zakres iteracji:** 3 - 4
+# Wymagania względem wersji projektu
 
----
+## Wersja 1.
 
-#### 07: Ustalenie formatu danych przekazanych grupie od raportu
+- [ ] podjęcie decyzji odnośnie sposobu wizualizacji wyników (jaka technologia)
+- [ ] opcjonalnie - w razie braku przeprowadzonych badań - zaprezentowanie przykładowych wizualizacji dla obydwu typów wykresów (dla testowych danych)
+- [ ] określenie wartości parametrów, dla jakich będą przeprowadzone badania symulacji z generatorem strumienia zgłoszeń o rozkładzie Poissona
+- [ ] wykonanie co najmniej części badań dla symulacji z generatorem strumienia zgłoszeń o rozkładzie Poissona
+- [ ] wykonanie wizualizacji dla wyników badań z poprzedniego punktu
+- [ ] opisanie sposobu przeprowadzenia badań
+- [ ] dostarczenie grupie od raportu dotychczasowych rezultatów pracy
 
-Grupie od raportu należy dostarczyć obrazki z wykresami, opis przeprowadzonego badania (wybrane kombinacje parametrów itp.) i wnioski.
+## Wersja 2.
 
-**Zakres iteracji:** 2 - 4
-
----
-
-#### 08: Ustalenie formatu danych przekazanych grupie od algorytmu alternatywnego
-
-Grupie od algorytmu alternatywnego należy dostarczyć wyniki pomiarów w takiej formie, by mogły być one wykorzystane do porównania obu algorytmów.
-
-W skrócie:
-* dla pomiarów z wykorzystaniem rozkładu Poissona: prawdopodobieństwo odrzucenia zgłoszenia wyliczone dla każdej rozważanej krotki (L, V<sub>Z</sub>, &lambda;),
-* dla pomiarów z wykorzystaniem rozkładu On-Off: prawdopodobieństwo odrzucenia zgłoszenia wyliczone dla każdej rozważanej krotki (L, V<sub>Z</sub>, &lambda;, R<sub>ON</sub>).
-
-Proszę ustalić szczegóły z grupą od alg. alternatywnego (może jakiś inny format będzie wygodniejszy).
-
-**Zakres iteracji:** 0 - 4
+- [ ] określenie wartości parametrów, dla jakich będą przeprowadzone kompletne badania symulacji z generatorem strumienia zgłoszeń o rozkładzie Poissona oraz On-Off
+- [ ] wykonanie kompletnych badań dla symulacji z generatorem strumienia zgłoszeń o rozkładzie Poissona
+- [ ] wykonanie wizualizacji dla wyników badań z poprzedniego punktu
+- [ ] wykonanie kompletnych badań dla symulacji z generatorem strumienia zgłoszeń o rozkładzie On-Off
+- [ ] wykonanie wizualizacji dla wyników badań z poprzedniego punktu
+- [ ] opisanie sposobu przeprowadzenia badań
+- [ ] sformułowanie wniosków na podstawie wyników eksperymentów
+- [ ] jeżeli to możliwe - skonfrontowanie ich z obecnym stanem wiedzy poznanym w ramach studiów literaturowych (współpraca z grupą od teorii)
+- [ ] wybranie najbardziej reprezentacyjnych zwizualizowanych wyników (w przypadku bardzo dużej liczby obrazków)
+- [ ] dostarczenie grupie od raportu rezultatów pracy (wybrane obrazki, wnioski)
 
 ---
 
 # Uwagi, dyskusje
-
