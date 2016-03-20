@@ -13,8 +13,23 @@ Zakładamy, że:
 - wszystkie zgłoszenia należą do tej samej klasy i "kosztują" jeden żeton,
 - kolejka zgłoszeń oczekujących jest kolejką typu FCFS (first-come, first-served).
 
+# Wersja problemu: L<sub>Q</sub> = 0
+
+[[images/sym-no-queue.png]]
+
+
+# Wersja problemu: L<sub>Q</sub> = &#x221e;
+
+[[images/sym-infinite-queue.png]]
+
+
+# Wersja problemu: L<sub>Q</sub> = K
+
+[[images/sym-finite-queue.png]]
 
 # Opis modelu
+
+Bez wgłębiania się w konkretną architekturę systemu symulacyjnego, w modelu symulacji można wyróżnić następujące składowe:
 
 ### Generator strumienia zgłoszeń o zadanym rozkładzie
 
@@ -40,20 +55,6 @@ Zachowanie modułu różni się w zależności od wersji problemu. Dla wersji:
 * L<sub>Q</sub> = K - zgłoszenie trafia na koniec kolejki, jeśli jest w niej miejsce (mniej niż K zgłoszeń). Wpp. zostaje odrzucone. Tak długo, jak w wiadrze znajduje się żeton, pierwsze zgłoszenie z kolejki jest akceptowane.
 
 
-# Wersja problemu: L<sub>Q</sub> = 0
+### Inne
 
-[[images/sym-no-queue.png]]
-
-
-# Wersja problemu: L<sub>Q</sub> = &#x221e;
-
-[[images/sym-infinite-queue.png]]
-
-
-# Wersja problemu: L<sub>Q</sub> = K
-
-[[images/sym-finite-queue.png]]
-
-# Model
-
-[[images/sym-model.png]]
+Oprócz tych składowych konieczne jest zapewnienie mechanizmu zbierającego dane statystyczne (wykorzystywane do obliczania wyników) oraz mechanizm koordynujący pracę wymienionych składowych.
