@@ -6,7 +6,7 @@
 * [[Model symulacji dla algorytmu wiadrowego]]
 * Wymagania
   * [[Wstęp teoretyczny|Wymagania: Wstęp teoretyczny]]
-  * [[Implementacja algorytmu wiadrowego|Wymagania: Implementacja algorytmu wiadrowego]]
+  * [[Implementacja symulacji|Wymagania: Implementacja symulacji]]
   * [[Badanie algorytmu wiadrowego|Wymagania: Badanie algorytmu wiadrowego]]
   * [[Raport|Wymagania: Raport]]
 * [[Wybrane narzędzia]]
