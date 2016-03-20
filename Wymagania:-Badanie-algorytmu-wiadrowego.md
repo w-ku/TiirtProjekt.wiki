@@ -18,7 +18,18 @@ Parametry:
 3. Prędkość napływania żetonów: V<sub>Z</sub> &isin; { V<sub>Z<sub>1</sub></sub>, V<sub>Z<sub>2</sub></sub>, V<sub>Z<sub>3</sub></sub>, ... }
 4. Intensywność zgłoszeń: &lambda; &isin; { &lambda;<sub>1</sub>, &lambda;<sub>2</sub>, ..., &lambda;<sub>max</sub> }
 
-Ustalone wartości:
+### Badania dla strumienia o rozkładzie On-Off
+
+Parametry:
+
+1. Rozmiar kolejki zgłoszeń oczekujących: L<sub>Q</sub> &isin; { 0, &#x221e;, L<sub>Q<sub>1</sub></sub>, L<sub>Q<sub>2</sub></sub>, L<sub>Q<sub>3</sub></sub>, ... }
+2. Maksymalna liczba żetonów w wiadrze: L<sub>Z</sub> &isin; { L<sub>Z<sub>1</sub></sub>, L<sub>Z<sub>2</sub></sub>, L<sub>Z<sub>3</sub></sub>, ... }
+3. Prędkość napływania żetonów: V<sub>Z</sub> &isin; { V<sub>Z<sub>1</sub></sub>, V<sub>Z<sub>2</sub></sub>, V<sub>Z<sub>3</sub></sub>, ... }
+4. Stosunek czasu w stanie ON do czasu trwania symulacji: R<sub>ON</sub> &isin; { R<sub>ON<sub>1</sub></sub>, R<sub>ON<sub>2</sub></sub>, R<sub>ON<sub>3</sub></sub>, ... }
+5. Intensywność zgłoszeń: &lambda; &isin; { &lambda;<sub>1</sub>, &lambda;<sub>2</sub>, ..., &lambda;<sub>max</sub> }
+
+
+### Ustalone wartości parametrów
 
 | L<sub>Q</sub>             | Wartość |
 |---------------------------|---------|
@@ -40,6 +51,13 @@ Ustalone wartości:
 | V<sub>Z<sub>2</sub></sub> |         |
 | V<sub>Z<sub>3</sub></sub> |         |
 | ...                       |         |
+
+| R<sub>ON</sub>             | Wartość |
+|----------------------------|---------|
+| R<sub>ON<sub>1</sub></sub> |         |
+| R<sub>ON<sub>2</sub></sub> |         |
+| R<sub>ON<sub>3</sub></sub> |         |
+| ...                        |         |
 
 | &lambda;                         | Wartość |
 |----------------------------------|---------|
