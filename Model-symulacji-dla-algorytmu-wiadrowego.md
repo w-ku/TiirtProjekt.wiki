@@ -59,5 +59,6 @@ Zachowanie modułu różni się w zależności od wersji problemu. Dla wersji:
 
 Oprócz tych składowych konieczne jest zapewnienie mechanizmu zbierającego dane statystyczne (wykorzystywane do obliczania wyników) oraz mechanizm koordynujący pracę wymienionych składowych.
 
+---
 
 # Uwagi, dyskusje
