@@ -18,7 +18,7 @@
 ### 3. Wymagania
 
 1. Wymagania będą umiejscowione na tej wiki, na osobnych stronach powiązanych z poszczególnymi częściami projektu.
-2. Każda osoba powinna zapoznać się z wymaganiami związanymi z jej częścią projektu (niektóre grupy będą mieć więcej niż jedną stronę na wiki).
+2. Każda osoba powinna zapoznać się z wymaganiami związanymi z jej częścią projektu.
 3. Proszę nie modyfikować na własną rękę wymagań. Uwagi i propozycje proszę napisać w sekcji *"Uwagi, dyskusje"*, która znajduje się na dole każdej strony z wymaganiami.
 4. Przed rozpoczęciem kolejnej iteracji grupa od wymagań definiuje wymagania dotyczące zakresu prac przeznaczonych na kolejną iterację oraz uaktualnia już istniejące wymagania, jeżeli zajdzie taka potrzeba.
 5. Obecne na wiki wymagania dotyczące aktualnie trwającej iteracji mogą ulec modyfikacji, jednak poważne zmiany będą uzgadniane z konkretną grupą bądź całym zespołem (dla przykładu, poważną zmianą jest zmiana funkcjonalności, niepoważną - poprawa literówki lub dodanie nowych informacji mających na celu dospecyfikowanie wymagania).
