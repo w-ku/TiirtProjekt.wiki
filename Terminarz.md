@@ -44,6 +44,8 @@ Iteracja "zapasowa", w razie konieczności dopracowania jakichś elementów proj
 ## Wersja 3. (?)
 
 
-# Uwaga
+# Uwagi, dyskusje
+
+## Możliwe przesunięcia
 
 W wypadku dużych spóźnień, może się okazać, że trzeba będzie dodać dodatkową iterację do pierwszej wersji. Wtedy rzeczy przypisane do iteracji 3. przejdą na 4., a z 4. na 5.
