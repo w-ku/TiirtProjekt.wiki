@@ -33,3 +33,7 @@ Głównymi celami projektu są:
 7. Przygotowanie raportu zawierającego wyniki prac.
 
 Szczegółowe wymagania znajdą się na stronach poświęconych konkretnym częściom projektu.
+
+---
+
+# Uwagi, dyskusje
