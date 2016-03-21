@@ -41,3 +41,7 @@
 5. Zadanie po zamknięciu powinno być zweryfikowane przez grupę od wymagań. W razie niezgodności powinno być otworzone ponownie z komentarzem wyjaśniającym powód. W razie braku niezgodności osoba weryfikujaca powinna umieścić komentarz potwierdzający weryfikację, bez ponownego otwierania.
 6. Przed rozpoczęciem kolejnej iteracji grupa od wymagań dodaje nowe zadania na podstawie wymagań.
 7. W przypadku niezakończonych zadań, grupa od wymagań decyduje, co począć z takim zadaniem (przenieść do kolejnej iteracji, przenieść część, zrezygnować itd.).
+
+---
+
+# Uwagi, dyskusje
