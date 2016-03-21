@@ -11,6 +11,7 @@ Należy zapewnić reszcie zespołu dostęp do aktualnej wersji raportu (ułatwi 
 ## Zawartość raportu
 
 Raport powinien zawierać:
+* cele i ogólne założenia projektu (abstrakt)
 * wstęp teoretyczny
 * opis rozważanego modelu symulacji
 * opis implementacji symulacji
@@ -26,6 +27,7 @@ Należy uzgodnić format otrzymywanych danych z odpowiednimi grupami.
 ## Wersja 1.
 
 - [ ] podjęcie decyzji odnośnie wybranego narzędzia
+- [ ] zawarcie celów i ogólnych założeń projektu (abstrakt)
 - [ ] zawarcie wstępnej wersji wstępu teoretycznego i wstępnej bibliografii
 - [ ] zawarcie opisu rozważanego modelu symulacji
 - [ ] zawarcie przykładowych wyników badań (w postaci wykresów) lub wykresów dla testowych danych
