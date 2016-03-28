@@ -44,12 +44,21 @@ Jednak należy pamiętać, że implementacja musi zawierać poprawnie działają
 
 ## Opis
 
+### Time (typ danych)
+
+**Time** jest typem danych reprezentującym jednostkę czasową zegara symulacji (ważne, by typ ten mógł być przekonwertowany na sekundę).
+
+1 s = X Time (sekundy w czasie symulacji)  
+1 Time = Y s (sekundy w czasie rzeczywistym)
+
+Uzasadnienie: [w sekcji Uwagi, dyskusje](https://github.com/w-ku/TiirtProjekt/wiki/Wymagania%3A-Implementacja-symulacji#kwestia-time-i-sekundmilisekund).
+
 ### Symulacja
 
 Główny moduł programu. Odpowiada za koordynację działania innych modułów. Rozpoczyna i kończy symulację, zwraca wynik.
 
 **czasTrwaniaSymulacji : Time**  
-Czas trwania symulacji podawany jako argument całego programu, przechowywany w jednostkach **Time**. **Time** jest typem danych reprezentującym jednostkę czasową zegara symulacji (ważne, by typ ten mógł być przekonwertowany na s lub ms). Wykorzystywany do wykrycia momentu zakończenia symulacji oraz do generowania strumienia On-Off.
+Czas trwania symulacji podawany jako argument całego programu, przechowywany w jednostkach **Time**. Wykorzystywany do wykrycia momentu zakończenia symulacji oraz do generowania strumienia On-Off.
 
 **rozpocznijSymulację() : void**  
 Inicjalizuje wszystkie składowe systemu (**Zegar**, **GeneratorStrumieniaZgłoszeń**, **ModułDecydujący**).
@@ -169,3 +178,24 @@ Docelowo (to co wyżej, plus):
 ## Kwestia Time i sekund/milisekund
 
 Wykorzystanie jednostki Time może usprawnić badania. Przypuśćmy, że chcemy uruchomić symulację trwającą 600 sekund przy &lambda; = 10 (średnio 10 zgłoszeń na sekundę). Przyjmijmy przykładowo, że pojedyncza jednostka Time trwa 1 milisekundę czasu rzeczywistego. Zakładając, że 1 sekunda czasu symulacji odpowiada 100 jednostkom Time, potrzebujemy 600 * 100 * 0.001 = 60 sekund czasu rzeczywistego na przeprowadzenie symulacji, a więc 1 minutę zamiast 10.
+
+## Kwestia synchronizacji
+
+Należy zdecydować się na sposób synchronizacji działania poszczególnych składowych programu.
+
+Propozycje:
+
+#### Wątki
+
+Klasa **Symulacja** jest głównym wątkiem, który uruchamia i kończy wątki: **Zegar**, **GeneratorStrumieniaZgłoszeń**, **ModułDecydujący**, **Wiadro**. Najlepiej, aby wątki sygnalizowały inne wątki w odpowiednich momentach, np. wiadro sygnalizuje modułDecydujący w momencie napłynięcia żetonu, generatorStrumieniaZgłoszeń sygnalizuje modułDecydujący w momencie wysłania zgłoszenia, zegar sygnalizuje symulacji, że czas trwania symulacji został osiągnięty. Mniej ładną alternatywą są pętle w wątkach, które bez przerwy sprawdzają wyżej wymienione rzeczy.
+
+#### Sterowanie w klasie Symulacja
+
+Rozwiązanie mniej eleganckie, lecz prostsze: zawarcie metody "tick()" w klasach **Symulacja**, **Zegar**, **GeneratorStrumieniaZgłoszeń**, **ModułDecydujący**, **Wiadro**. Metoda ta zawierałaby czynności wykonywane przez poszczególne moduły w jednostce czasu Time.
+* symulacja.tick() wywołuje generatorStrumieniaZgłoszeń.tick(), wiadro.tick(), modułDecydujący.tick(), zegar.tick().
+* generatorStrumieniaZgłoszeń.tick() losuje zgodnie z ustalonym rozkładem ppb, czy wysłać w danej chwili zgłoszenie, czy nie.
+* wiadro.tick() sprawdza, czy w danej chwili należy dodać żeton do wiadra.
+* modułDecydujący.tick() sprawdza, czy przybyło nowe zgłoszenie (jeśli tak, podejmuje decyzję dot. akceptacji/odrzucenia/dodania do kolejki). Następnie sprawdza, czy zgłoszenie z frontu kolejki może zostać zaakceptowane.
+* zegar.tick() inkrementuje wartość czasu zegara.
+
+Należy zauważyć, że w tym zadaniu klasa Zegar jest raczej zbędna, ponieważ aktualny czas symulacji możemy trzymać i uaktualniać w klasie Symulacja.
