@@ -1,6 +1,6 @@
 Poniżej znajduje się planowany podział na wersje i iteracje.
 
-## Wersja 1. (06.04.2016)
+## Wersja 1. (13.04.2016)
 
 #### Iteracja 0. (do 16.03.2016)
 
@@ -8,13 +8,17 @@ Iteracja wstępna, podczas której należy sformułować wstępne wymagania, pod
 
 #### Iteracja 1. (do 30.03.2016)
 
+Kontynuacja działań z iteracji 0. z uwzględnieniem zmian w założeniach projektu, tzn. rezygnacji z badania alternatywnego algorytmu oraz zwiększenia zakresu badań algorytmu wiadrowego.
+
+#### Iteracja 2. (do 06.04.2016)
+
 W czasie tej iteracji odbędzie się dospecyfikowanie wymagań i początkowe etapy pracy nad projektem w poszczególnych grupach:
 * grupa teoretyczna zajmie się studiami literaturowymi dot. ogólnej tematyki analizy ruchu sieciowego oraz prac traktujących o właściwościach algorytmów wiadra z żetonami / cieknącego wiadra (może to pomóc w doborze badanych parametrów)
 * grupa od implementacji symulacji podejmie decyzję odnośnie użytej technologii i zacznie prace nad implementacją
 * grupa od badań i wizualizacji podejmie decyzję odnośnie użytej technologii oraz sposobu przeprowadzania badań
 * grupa od raportu podejmie decyzję odnośnie użytej technologii
 
-#### Iteracja 2. (do 06.04.2016)
+#### Iteracja 3. (do 13.04.2016)
 
 W ramach tej iteracji powinna powstać pierwsza wersja projektu, tzn.
 * wstępna wersja wstępu teoretycznego (z określoną bibliografią)
@@ -23,20 +27,20 @@ W ramach tej iteracji powinna powstać pierwsza wersja projektu, tzn.
 * wstępna wersja raportu zawierająca dotychczasowe postępy
 
 
-## Wersja 2. (20.04.2006, ew. 27.04.2016)
+## Wersja 2. (27.04.2006, ew. 04.05.2016)
 
-#### Iteracja 3. (do 13.04.2016)
+#### Iteracja 4. (do 20.04.2016)
 
 W ramach tej iteracji powinna powstać kompletna implementacja symulacji, tak aby można było przeprowadzić kompletne badania.
 
-#### Iteracja 4. (do 20.04.2016)
+#### Iteracja 5. (do 27.04.2016)
 
 W ramach tej iteracji należy:
 * przygotować ostateczną wersję wstępu teoretycznego
 * przygotować ostateczną wersję wyników badań skuteczności algorytmu wiadrowego (dla rozkładów Poissona i On-Off)
 * przygotować ostateczną wersję raportu
 
-#### Iteracja 5. (do 27.04.2016)
+#### Iteracja 6. (do 04.05.2016)
 
 Iteracja "zapasowa", w razie konieczności dopracowania jakichś elementów projektu (najprawdopodobniej może się to tyczyć raportu).
 
@@ -49,3 +53,5 @@ Iteracja "zapasowa", w razie konieczności dopracowania jakichś elementów proj
 ## Możliwe przesunięcia
 
 W wypadku dużych spóźnień, może się okazać, że trzeba będzie dodać dodatkową iterację do pierwszej wersji. Wtedy rzeczy przypisane do iteracji 3. przejdą na 4., a z 4. na 5.
+
+28.03.2016. - Zdecydowałem się na powyższy manewr. Oznacza to, że terminy przesuwają się z grubsza o tydzień.
