@@ -11,7 +11,7 @@ Głównymi celami projektu są:
 
   Dla każdego problemu należy rozważyć dwa przypadki (podproblemy):
   * równomierne przybywanie zgłoszeń: strumień zgłoszeń o rozkładzie Poissona z ustalonym parametrem &lambda;,
-  * "wybuchy" zgłoszeń: strumień zgłoszeń o rozkładzie On-Off z ustalonymi parametrami R<sub>ON</sub> (stosunek czasu w stanie ON do sumarycznego czasu działania symulacji) i &lambda; (intensywność przybywania zgłoszeń w stanie ON).
+  * "wybuchy" zgłoszeń: strumień zgłoszeń o rozkładzie On-Off z ustalonymi parametrami &lambda;<sub>ON</sub> (parametr określający średnią długość okresów czasu w stanie ON), &lambda;<sub>OFF</sub> (parametr określający średnią długość okresów czasu w stanie OFF) i &lambda; (intensywność przybywania zgłoszeń w stanie ON).
 
   Zakładamy, że:
   - wszystkie zgłoszenia należą do tej samej klasy i "kosztują" jeden żeton,
