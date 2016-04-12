@@ -25,8 +25,9 @@ Parametry:
 1. Rozmiar kolejki zgłoszeń oczekujących: L<sub>Q</sub> &isin; { 0, &#x221e;, L<sub>Q<sub>1</sub></sub>, L<sub>Q<sub>2</sub></sub>, L<sub>Q<sub>3</sub></sub>, ... }
 2. Maksymalna liczba żetonów w wiadrze: L<sub>Z</sub> &isin; { L<sub>Z<sub>1</sub></sub>, L<sub>Z<sub>2</sub></sub>, L<sub>Z<sub>3</sub></sub>, ... }
 3. Prędkość napływania żetonów: V<sub>Z</sub> &isin; { V<sub>Z<sub>1</sub></sub>, V<sub>Z<sub>2</sub></sub>, V<sub>Z<sub>3</sub></sub>, ... }
-4. Stosunek czasu w stanie ON do czasu trwania symulacji: R<sub>ON</sub> &isin; { R<sub>ON<sub>1</sub></sub>, R<sub>ON<sub>2</sub></sub>, R<sub>ON<sub>3</sub></sub>, ... }
-5. Intensywność zgłoszeń: &lambda; &isin; { &lambda;<sub>1</sub>, &lambda;<sub>2</sub>, ..., &lambda;<sub>max</sub> }
+4. Średnia długość okresów czasu w stanie ON: &lambda;<sub>ON</sub> &isin; { &lambda;<sub>ON<sub>1</sub></sub>, &lambda;<sub>ON<sub>2</sub></sub>, &lambda;<sub>ON<sub>3</sub></sub>, ... }
+5. Średnia długość okresów czasu w stanie OFF: &lambda;<sub>OFF</sub> &isin; { &lambda;<sub>OFF<sub>1</sub></sub>, &lambda;<sub>OFF<sub>2</sub></sub>, &lambda;<sub>OFF<sub>3</sub></sub>, ... }
+6. Intensywność zgłoszeń: &lambda; &isin; { &lambda;<sub>1</sub>, &lambda;<sub>2</sub>, ..., &lambda;<sub>max</sub> }
 
 
 ### Ustalone wartości parametrów
@@ -52,12 +53,19 @@ Parametry:
 | V<sub>Z<sub>3</sub></sub> |         |
 | ...                       |         |
 
-| R<sub>ON</sub>             | Wartość |
-|----------------------------|---------|
-| R<sub>ON<sub>1</sub></sub> |         |
-| R<sub>ON<sub>2</sub></sub> |         |
-| R<sub>ON<sub>3</sub></sub> |         |
-| ...                        |         |
+| &lambda;<sub>ON</sub>             | Wartość |
+|-----------------------------------|---------|
+| &lambda;<sub>ON<sub>1</sub></sub> |         |
+| &lambda;<sub>ON<sub>2</sub></sub> |         |
+| &lambda;<sub>ON<sub>3</sub></sub> |         |
+| ...                               |         |
+
+| &lambda;<sub>OFF</sub>             | Wartość |
+|-----------------------------------|---------|
+| &lambda;<sub>OFF<sub>1</sub></sub> |         |
+| &lambda;<sub>OFF<sub>2</sub></sub> |         |
+| &lambda;<sub>OFF<sub>3</sub></sub> |         |
+| ...                               |         |
 
 | &lambda;                         | Wartość |
 |----------------------------------|---------|
@@ -87,9 +95,9 @@ Na jednym obrazku powinno znaleźć się kilka wykresów pogrupowanych względem
 
 Typy wykresów takie same jak w przypadku strumienia o rozkładzie Poissona.
 
-Na jednym obrazku powinno znaleźć się kilka wykresów pogrupowanych względem L<sub>Q</sub> i ustalonego R<sub>ON</sub> oraz jednego z ustalonych parametrów wiadra, tj.:
-* dla ustalonych L<sub>Q</sub>, R<sub>ON</sub> i L<sub>Z</sub> na obrazku powinny się znaleźć wykresy odpowiadające rozważanym wartościom V<sub>Z<sub>1</sub></sub>, V<sub>Z<sub>2</sub></sub>, ... 
-* dla ustalonych L<sub>Q</sub>, R<sub>ON</sub> i V<sub>Z</sub> na obrazku powinny się znaleźć wykresy odpowiadające rozważanym wartościom L<sub>Z<sub>1</sub></sub>, L<sub>Z<sub>2</sub></sub>, ... 
+Na jednym obrazku powinno znaleźć się kilka wykresów pogrupowanych względem L<sub>Q</sub>, ustalonych &lambda;<sub>ON</sub>, &lambda;<sub>OFF</sub> oraz jednego z ustalonych parametrów wiadra, tj.:
+* dla ustalonych L<sub>Q</sub>, &lambda;<sub>ON</sub>, &lambda;<sub>OFF</sub> i L<sub>Z</sub> na obrazku powinny się znaleźć wykresy odpowiadające rozważanym wartościom V<sub>Z<sub>1</sub></sub>, V<sub>Z<sub>2</sub></sub>, ... 
+* dla ustalonych L<sub>Q</sub>, &lambda;<sub>ON</sub>, &lambda;<sub>OFF</sub> i V<sub>Z</sub> na obrazku powinny się znaleźć wykresy odpowiadające rozważanym wartościom L<sub>Z<sub>1</sub></sub>, L<sub>Z<sub>2</sub></sub>, ... 
 
 
 ## Wnioski i opis sposobu przeprowadzenia badań
