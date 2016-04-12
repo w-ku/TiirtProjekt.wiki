@@ -56,5 +56,5 @@ Dokończenie prac w razie zaległości.
 
 W wypadku dużych spóźnień, może się okazać, że trzeba będzie dodać dodatkową iterację do pierwszej wersji. Wtedy rzeczy przypisane do iteracji 3. przejdą na 4., a z 4. na 5.
 
-28.03.2016. - Zdecydowałem się na powyższy manewr. Oznacza to, że terminy przesuwają się z grubsza o tydzień.
-12.04.2016. - Przesunięcie terminów wersji o tydzień.
+* 28.03.2016. - Zdecydowałem się na powyższy manewr. Oznacza to, że terminy przesuwają się z grubsza o tydzień.
+* 12.04.2016. - Przesunięcie terminów wersji o tydzień.
