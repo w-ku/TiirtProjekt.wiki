@@ -7,7 +7,7 @@ Symulacja ma na celu umożliwienie przetestowania rozpatrywanej wersji algorytmu
 
 Dla każdego problemu należy rozważyć dwa przypadki (podproblemy):
 * równomierne przybywanie zgłoszeń: strumień zgłoszeń o rozkładzie Poissona z ustalonym parametrem &lambda;,
-* "wybuchy" zgłoszeń: strumień zgłoszeń o rozkładzie On-Off z ustalonymi parametrami R<sub>ON</sub> (stosunek czasu w stanie ON do sumarycznego czasu działania symulacji) i &lambda; (intensywność przybywania zgłoszeń w stanie ON).
+* "wybuchy" zgłoszeń: strumień zgłoszeń o rozkładzie On-Off z ustalonymi parametrami &lambda;<sub>ON</sub> (parametr określający średnią długość okresów czasu w stanie ON), &lambda;<sub>OFF</sub> (parametr określający średnią długość okresów czasu w stanie OFF) i &lambda; (intensywność przybywania zgłoszeń w stanie ON).
 
 Zakładamy, że:
 - wszystkie zgłoszenia należą do tej samej klasy i "kosztują" jeden żeton,
@@ -33,11 +33,41 @@ Bez wgłębiania się w konkretną architekturę systemu symulacyjnego, w modelu
 
 ### Generator strumienia zgłoszeń o zadanym rozkładzie
 
-Generator potrafi generować wybrany strumień zgłoszeń:
-* o rozkładzie Poissona z zadanym parametrem &lambda; (średnia intensywność zgłoszeń),
-* o rozkładzie On-Off z zadanymi parametrami R<sub>ON</sub> i &lambda;, tj. strumienia, który w stanie ON ma rozkład Poissona z parametrem &lambda;, a w stanie OFF nie wysyła żadnych zgłoszeń. R<sub>ON</sub> określa stosunek czasu w stanie ON do całkowitego czasu trwania symulacji. Np. jeżeli R<sub>ON</sub> = 10%, a symulacja trwa 10 minut, to strumień powinien być w stanie ON przez 1 minutę w ramach trwania całej symulacji.
+Generator potrafi generować strumień zgłoszeń o zadanym rozkładzie.
 
-Zgłoszenie zawiera w sobie czas jego wysłania.
+#### Generator strumienia zgłoszeń o rozkładzie Poissona
+
+Parametry:
+* &lambda; - średnia intensywność zgłoszeń
+
+&lambda; określa średnią liczbę zgłoszeń w ustalonym przedziale czasowym (sekundzie). Długość odstępów czasu pomiędzy kolejnymi zgłoszeniami jest zadana [rozkładem wykładniczym](https://en.wikipedia.org/wiki/Exponential_distribution) z parametrem &lambda; (średnia długość wynosi &lambda;<sup>-1</sup>).
+
+Najlepiej, aby generator generował długości odstępów między kolejnymi zgłoszeniami.
+
+#### Generator strumienia zgłoszeń o rozkładzie On-Off
+
+Parametry:
+* &lambda;<sub>OFF</sub> - średnia długość okresów czasu w stanie OFF
+* &lambda;<sub>ON</sub> - średnia długość okresów czasu w stanie ON
+* &lambda; - średnia intensywność zgłoszeń w stanie ON
+
+Przyjmujemy następujące założenia:
+* stanem początkowym jest OFF
+* &lambda;<sub>ON</sub>, &lambda;<sub>OFF</sub> i &lambda; są niezależne od siebie
+
+Generator strumienia o rozkładzie On-Off składa się z trzech generatorów:
+* generator długości okresów czasu w stanie OFF (zadanych rozkładem wykładniczym z parametrem &lambda;<sub>OFF</sub>)
+* generator długości okresów czasu w stanie ON (zadanych rozkładem wykładniczym z parametrem &lambda;<sub>ON</sub>)
+* generator długości odstępów czasu pomiędzy kolejnymi zgłoszeniami wysyłanymi w stanie ON (zadanych rozkładem wykładniczym z parametrem &lambda;)
+
+Sposób działania strumienia On-Off zaprezentowano na poniższym obrazku:
+
+[[images/on-off-example.png]]
+
+Proszę zauważyć, że:
+* długości okresów (t<sub>0</sub>, t<sub>1</sub>), (t<sub>2</sub>, t<sub>3</sub>), (t<sub>4</sub>, t<sub>5</sub>), (t<sub>6</sub>, t<sub>7</sub>) są generowane przez generator rozkładu wykładniczego z parametrem &lambda;<sub>OFF</sub>
+* długości okresów (t<sub>1</sub>, t<sub>2</sub>), (t<sub>3</sub>, t<sub>4</sub>), (t<sub>5</sub>, t<sub>6</sub>), (t<sub>7</sub>, t<sub>8</sub>) są generowane przez generator rozkładu wykładniczego z parametrem &lambda;<sub>ON</sub>
+* długości odstępów czasu pomiędzy kolejnymi zgłoszeniami w ramach każdego osobnego okresu w stanie ON są generowane przez generator rozkładu wykładniczego z parametrem &lambda;
 
 
 ### Wiadro
