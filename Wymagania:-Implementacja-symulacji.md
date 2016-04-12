@@ -44,7 +44,12 @@ Jednak należy pamiętać, że implementacja musi zawierać poprawnie działają
 
 [[images/arch_impl.png]]
 
-[**Powiększona wersja**](https://raw.githubusercontent.com/wiki/w-ku/TiirtProjekt/images/arch_impl.png)
+Historia wersji:
+* [**1.1 (aktualna)**](https://raw.githubusercontent.com/wiki/w-ku/TiirtProjekt/images/arch_impl.png)
+  * dodanie *docelowaLiczbaZgłoszeńZaakceptowanych* do klasy Symulacja
+  * uaktualnienie strumienia On-Off
+  * zmieniono typ lambd z Integer na Real
+* [1.0](https://raw.githubusercontent.com/wiki/w-ku/TiirtProjekt/images/arch_impl-1.0.png)
 
 ## Opis
 
