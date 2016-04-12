@@ -6,7 +6,7 @@ Punkt 6. (*"skonfrontowanie wyników z obecnym stanem wiedzy poznanym w ramach s
 
 ## Badania
 
-Należy przyjąć ten sam czas trwania symulacji dla wszystkich przypadków testowych (czas trwania symulacji będzie podawany programowi jako argument).
+Należy ustalić ten sam warunek stopu dla przypadków testowych. Warunkiem stopu będzie najprawdopodobniej docelowa liczba zaakceptowanych zgłoszeń (podawana programowi jako argument).
 
 
 ### Badania dla strumienia o rozkładzie Poissona
