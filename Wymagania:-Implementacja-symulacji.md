@@ -8,13 +8,17 @@ Model symulacji na wysokim poziomie abstrakcji oraz jego opis: [[Model symulacji
 # Argumenty wejściowe
 
 Program powinien dostawać jako argumenty wejściowe:
-* czas trwania symulacji (najprawdopodobniej w podany w sekundach)
+* warunek zakończenia symulacji
+  * czas trwania symulacji (najprawdopodobniej w podany w sekundach)
+  * docelowa liczba zaakceptowanych zgłoszeń
 * maksymalny rozmiar kolejki zgłoszeń oczekujących: L<sub>Q</sub> &isin; { 0, INF, K }
 * maksymalna liczba żetonów w wiadrze: L<sub>Z</sub>
 * prędkość napływania żetonów: V<sub>Z</sub>
 * typ rozkładu strumienia zgłoszeń (np. "poisson" lub "onoff")
-* intensywność zgłoszeń &lambda; (dla obu rozkładów - w rozkładzie OnOff reguluje intensywność zgłoszeń w stanie ON)
-* stosunek czasu w stanie ON do czasu trwania symulacji: R<sub>ON</sub> (dla rozkładu OnOff)
+* intensywność zgłoszeń &lambda; (dla obu rozkładów - w rozkładzie On-Off reguluje intensywność zgłoszeń w stanie ON)
+* dla strumienia On-Off również:
+  * &lambda;<sub>ON</sub> (parametr określający średnią długość okresów czasu w stanie ON)
+  * &lambda;<sub>OFF</sub> (parametr określający średnią długość okresów czasu w stanie OFF)
 * rodzaj wyjścia (stdout, file) 
 
 # Wyniki
@@ -58,7 +62,10 @@ Uzasadnienie: [w sekcji Uwagi, dyskusje](https://github.com/w-ku/TiirtProjekt/wi
 Główny moduł programu. Odpowiada za koordynację działania innych modułów. Rozpoczyna i kończy symulację, zwraca wynik.
 
 **czasTrwaniaSymulacji : Time**  
-Czas trwania symulacji podawany jako argument całego programu, przechowywany w jednostkach **Time**. Wykorzystywany do wykrycia momentu zakończenia symulacji oraz do generowania strumienia On-Off.
+Czas trwania symulacji podawany jako argument całego programu, przechowywany w jednostkach **Time**. Wykorzystywany do wykrycia momentu zakończenia symulacji.
+
+**docelowaLiczbaZgłoszeńZaakceptowanych : Integer**  
+Alternatywny warunek stopu symulacji. Symulacja powinna zakończyć się po osiągnięciu docelowej liczby zaakceptowanych zgłoszeń.
 
 **rozpocznijSymulację() : void**  
 Inicjalizuje wszystkie składowe systemu (**Zegar**, **GeneratorStrumieniaZgłoszeń**, **ModułDecydujący**).
@@ -74,7 +81,7 @@ Obiekt posiadany przez **Symulację**. Jest wykorzystywany do kontrolowania czas
 
 ### GeneratorStrumieniaZgłoszeń
 
-Obiekt posiadany przez **Symulację**. **GSZPoisson** generuje strumień zgłoszeń o rozkładzie Poissona z parametrem &lambda;, **GSZOnOff** - o rozkładzie On-Off z parametrami &lambda; i R<sub>ON</sub>.
+Obiekt posiadany przez **Symulację**. **GSZPoisson** generuje strumień zgłoszeń o rozkładzie Poissona z parametrem &lambda;, **GSZOnOff** - o rozkładzie On-Off z parametrami &lambda;, &lambda;<sub>ON</sub> i &lambda;<sub>OFF</sub>.
 
 **inicjalizujStrumień() : void**  
 Zaczyna generować obiekty klasy **Zgłoszenie** i wysyła je do określonego obiektu klasy **ModułDecydujący** wedle ustalonego rozkładu.
