@@ -4,10 +4,10 @@ Ogólnie nt. tego, co trzeba zrobić: [[Cele i ogólne założenia projektu]] (p
 
 Punkt 6. (*"skonfrontowanie wyników z obecnym stanem wiedzy poznanym w ramach studiów literaturowych"*) należy skonsultować z grupą od teorii.
 
+
 ## Badania
 
 Należy ustalić ten sam warunek stopu dla przypadków testowych. Warunkiem stopu będzie najprawdopodobniej docelowa liczba zaakceptowanych zgłoszeń (podawana programowi jako argument).
-
 
 ### Badania dla strumienia o rozkładzie Poissona
 
@@ -17,6 +17,35 @@ Parametry:
 2. Maksymalna liczba żetonów w wiadrze: L<sub>Z</sub> &isin; { L<sub>Z<sub>1</sub></sub>, L<sub>Z<sub>2</sub></sub>, L<sub>Z<sub>3</sub></sub>, ... }
 3. Prędkość napływania żetonów: V<sub>Z</sub> &isin; { V<sub>Z<sub>1</sub></sub>, V<sub>Z<sub>2</sub></sub>, V<sub>Z<sub>3</sub></sub>, ... }
 4. Intensywność zgłoszeń: &lambda; &isin; { &lambda;<sub>1</sub>, &lambda;<sub>2</sub>, ..., &lambda;<sub>max</sub> }
+
+Ustalone wartości parametrów:
+
+| L<sub>Q</sub>             | Wartość |
+|---------------------------|---------|
+| L<sub>Q<sub>1</sub></sub> |   10    |
+| L<sub>Q<sub>2</sub></sub> |   25    |
+| L<sub>Q<sub>3</sub></sub> |   50    |
+| L<sub>Q<sub>4</sub></sub> |   75    |
+
+| L<sub>Z</sub>             | Wartość |
+|---------------------------|---------|
+| L<sub>Z<sub>1</sub></sub> |    25   |
+| L<sub>Z<sub>2</sub></sub> |    50   |
+| L<sub>Z<sub>3</sub></sub> |   100   |
+| L<sub>Z<sub>4</sub></sub> |   200   |
+
+| V<sub>Z</sub>             | Wartość |
+|---------------------------|---------|
+| V<sub>Z<sub>1</sub></sub> |    4    |
+| V<sub>Z<sub>2</sub></sub> |    8    |
+| V<sub>Z<sub>3</sub></sub> |   16    |
+| V<sub>Z<sub>4</sub></sub> |   32    |
+
+| &lambda;                         | Wartość |
+|----------------------------------|---------|
+| ile wartości &lambda;            |   25    |
+| odstęp między kolejnymi &lambda; |    2    |
+
 
 ### Badania dla strumienia o rozkładzie On-Off
 
@@ -29,8 +58,7 @@ Parametry:
 5. Średnia długość okresów czasu w stanie OFF: &lambda;<sub>OFF</sub> &isin; { &lambda;<sub>OFF<sub>1</sub></sub>, &lambda;<sub>OFF<sub>2</sub></sub>, &lambda;<sub>OFF<sub>3</sub></sub>, ... }
 6. Intensywność zgłoszeń: &lambda; &isin; { &lambda;<sub>1</sub>, &lambda;<sub>2</sub>, ..., &lambda;<sub>max</sub> }
 
-
-### Ustalone wartości parametrów
+Ustalone wartości parametrów:
 
 | L<sub>Q</sub>             | Wartość |
 |---------------------------|---------|
@@ -61,11 +89,11 @@ Parametry:
 | ...                               |         |
 
 | &lambda;<sub>OFF</sub>             | Wartość |
-|-----------------------------------|---------|
+|------------------------------------|---------|
 | &lambda;<sub>OFF<sub>1</sub></sub> |         |
 | &lambda;<sub>OFF<sub>2</sub></sub> |         |
 | &lambda;<sub>OFF<sub>3</sub></sub> |         |
-| ...                               |         |
+| ...                                |         |
 
 | &lambda;                         | Wartość |
 |----------------------------------|---------|
